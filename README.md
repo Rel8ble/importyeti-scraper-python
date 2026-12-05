@@ -123,6 +123,23 @@ That sample had 18 overseas suppliers (8 in India) and 2 US importers. `example.
 - No contact details: phone numbers, e-mails and people's names are never collected.
 - ImportYeti rate-limits per IP; a run of 1,000 full records takes roughly 10-15 minutes at the default settings.
 
+## More scrapers
+
+Related scrapers by the same author (pay per result, run on your own Apify account):
+
+- [Alibaba Scraper & API - Products, Prices, MOQ & Suppliers](https://apify.com/rel8ble/alibaba-product-search-scraper) ([Python/Node examples](https://github.com/Rel8ble/alibaba-product-scraper-python))
+- [Alibaba Wholesale Scraper - Ready to Ship, MOQ & Price Tiers](https://apify.com/rel8ble/alibaba-wholesale-scraper) ([Python/Node examples](https://github.com/Rel8ble/alibaba-wholesale-scraper-python))
+- [Alibaba Supplier Search Scraper - Verified Manufacturers](https://apify.com/rel8ble/alibaba-supplier-search-scraper) ([Python/Node examples](https://github.com/Rel8ble/alibaba-supplier-search-scraper-python))
+- [Global Sources Scraper & API: Products, MOQ & Suppliers](https://apify.com/rel8ble/global-sources-scraper) ([Python/Node examples](https://github.com/Rel8ble/global-sources-scraper-python))
+- [IndiaMART Scraper & API - Indian Suppliers, Phones, GST](https://apify.com/rel8ble/indiamart-scraper) ([Python/Node examples](https://github.com/Rel8ble/indiamart-scraper-python))
+- [DHgate Scraper & API - Wholesale Products, Prices, MOQ](https://apify.com/rel8ble/dhgate-scraper) ([Python/Node examples](https://github.com/Rel8ble/dhgate-scraper-python))
+- [TradeKorea Scraper & API - Korean Suppliers, FOB Price, MOQ](https://apify.com/rel8ble/tradekorea-scraper) ([Python/Node examples](https://github.com/Rel8ble/tradekorea-scraper-python))
+- [Canadian Importers Database Scraper - Importers by HS Code](https://apify.com/rel8ble/canadian-importers-database-scraper)
+- [EPA SmartWay Carriers & Shippers Scraper - DOT, MC, SCAC](https://apify.com/rel8ble/smartway-partners-scraper) ([Python/Node examples](https://github.com/Rel8ble/smartway-carriers-scraper-python))
+- [Website Contact Details Scraper & Email Extractor - Phones](https://apify.com/rel8ble/website-contact-extractor) ([Python/Node examples](https://github.com/Rel8ble/website-contact-scraper-python))
+
+All 160+ scrapers: [apify.com/rel8ble](https://apify.com/rel8ble) and the [rel8ble catalog](https://github.com/Rel8ble/rel8ble-scrapers-mcp).
+
 ## Related
 
 - [alibaba-product-scraper-python](https://github.com/Rel8ble/alibaba-product-scraper-python): Alibaba products, prices, MOQ and suppliers

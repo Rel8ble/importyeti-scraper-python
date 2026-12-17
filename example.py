@@ -91,7 +91,7 @@ def main():
         sys.exit("Set APIFY_TOKEN first (console.apify.com/settings/integrations).")
     client = ApifyClient(TOKEN)
     run = client.actor(ACTOR).call(run_input=run_input)
-    summarize(list(client.dataset(run["defaultDatasetId"]).iterate_items()))
+    summarize(list(client.dataset(run.default_dataset_id).iterate_items()))
 
 
 if __name__ == "__main__":

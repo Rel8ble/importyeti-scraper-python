@@ -26,7 +26,7 @@ run = client.actor("rel8ble/importyeti-scraper").call(run_input={
     "minShipments": 10,
     "maxItems": 100,
 })
-for row in client.dataset(run["defaultDatasetId"]).iterate_items():
+for row in client.dataset(run.default_dataset_id).iterate_items():
     top = (row.get("topSuppliers") or [{}])[0]
     print(row["name"], row["shipments12m"], row["lastShipment"], top.get("name"))
 ```

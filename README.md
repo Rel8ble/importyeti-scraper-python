@@ -117,7 +117,7 @@ That sample had 18 overseas suppliers (8 in India) and 2 US importers. `example.
 
 ## Pricing and limits
 
-- $0.75 per 1,000 results, no start fee and no charge per search; failed requests are not charged.
+- $6.29 per 1,000 results, no start fee and no charge per search; failed requests are not charged.
 - Sea freight only: ImportYeti indexes US ocean bills of lading. Air freight, trucking and non-US trade are not in the data.
 - The search is ImportYeti's own and matches company names and product descriptions: the "yoga mats" sample also returned "Yoga Electronics" and "Yangjiang Yoga Kitchenware". Use precise product words, several synonyms and `minShipments` to clean lists.
 - No contact details: phone numbers, e-mails and people's names are never collected.
